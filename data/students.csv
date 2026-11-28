@@ -1,0 +1,21 @@
+student_id,name,department,semester,marks
+S001,Aarav,AI and DS,3,89
+S002,Nitya,AI and DS,3,75
+S003,Dev,AI and DS,5,67
+S004,Meera,AI and DS,5,92
+S005,Anil,CSE,3,78
+S006,Sahana,CSE,3,84
+S007,Samir,CSE,5,71
+S008,Tara,CSE,5,97
+S009,Ishaan,CSE,5,88
+S010,Riya,ECE,3,64
+S011,Vihaan,ECE,3,83
+S012,Anika,ECE,5,79
+S013,Aditi,ECE,5,73
+S014,Kiran,Mechanical,3,69
+S015,Ira,Mechanical,3,86
+S016,Nikhil,Mechanical,5,72
+S017,Zoya,Mechanical,5,81
+S018,Rohan,Mechanical,5,76
+S019,Arya,Mechanical,5,74
+S020,Diya,AI and DS,3,91.5

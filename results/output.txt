@@ -1,0 +1,53 @@
+Input rows: 20, partitions: 4
+All records
+Student(S001,Aarav,AI and DS,3,89.0)
+Student(S002,Nitya,AI and DS,3,75.0)
+Student(S003,Dev,AI and DS,5,67.0)
+Student(S004,Meera,AI and DS,5,92.0)
+Student(S005,Anil,CSE,3,78.0)
+Student(S006,Sahana,CSE,3,84.0)
+Student(S007,Samir,CSE,5,71.0)
+Student(S008,Tara,CSE,5,97.0)
+Student(S009,Ishaan,CSE,5,88.0)
+Student(S010,Riya,ECE,3,64.0)
+Student(S011,Vihaan,ECE,3,83.0)
+Student(S012,Anika,ECE,5,79.0)
+Student(S013,Aditi,ECE,5,73.0)
+Student(S014,Kiran,Mechanical,3,69.0)
+Student(S015,Ira,Mechanical,3,86.0)
+Student(S016,Nikhil,Mechanical,5,72.0)
+Student(S017,Zoya,Mechanical,5,81.0)
+Student(S018,Rohan,Mechanical,5,76.0)
+Student(S019,Arya,Mechanical,5,74.0)
+Student(S020,Diya,AI and DS,3,91.5)
+Before collect: 0 students checked
+Scores above 75
+S001 Aarav (AI and DS) 89.0
+S004 Meera (AI and DS) 92.0
+S005 Anil (CSE) 78.0
+S006 Sahana (CSE) 84.0
+S008 Tara (CSE) 97.0
+S009 Ishaan (CSE) 88.0
+S011 Vihaan (ECE) 83.0
+S012 Anika (ECE) 79.0
+S015 Ira (Mechanical) 86.0
+S017 Zoya (Mechanical) 81.0
+S018 Rohan (Mechanical) 76.0
+S020 Diya (AI and DS) 91.5
+After collect: 20 students checked, 12 passed
+Department count lineage
+(4) ShuffledRDD[4] at reduceByKey at StudentPerformance.scala:48 []
+ +-(4) MapPartitionsRDD[3] at map at StudentPerformance.scala:48 []
+    |  ParallelCollectionRDD[0] at parallelize at StudentPerformance.scala:29 []
+Students per department
+AI and DS: 5
+CSE: 5
+ECE: 4
+Mechanical: 6
+Mean marks: 79.48
+Highest marks: Tara (S008, CSE) 97.0
+Records processed per partition
+Partition 0: 5
+Partition 1: 5
+Partition 2: 5
+Partition 3: 5
